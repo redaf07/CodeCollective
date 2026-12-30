@@ -28,6 +28,20 @@ elif choice == "2":
     print("Your password is:", password)
 
 elif choice == "3":
+    
+elif choice == "4":
+    old = input("Enter old password: ")
+
+    if old == password:
+        new = input("Enter new password: ")
+        password = new
+        print("Password Changed Successfully!")
+    else:
+        print("Incorrect Old Password!")
+
+elif choice == "5":
+    print("Thank you! Visit Again!")
+
     print("Thank you! Exiting...")
 
 else:
