@@ -41,7 +41,22 @@ elif choice == "4":
 
 elif choice == "5":
     print("Thank you! Visit Again!")
+elif choice == "1":
+    attempts = 3
 
+    while attempts > 0:
+        user_password = input("Enter password: ")
+
+        if user_password == password:
+            print("Login Successful!")
+            break
+        else:
+            attempts -= 1
+            print("Wrong Password!")
+            print("Attempts left:", attempts)
+
+    if attempts == 0:
+        print("Account temporarily locked!")
     print("Thank you! Exiting...")
 
 else:
