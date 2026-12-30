@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeCollective</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+            color: #222;
+        }
+
+        nav {
+            background: #24292f;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        h1 {
+            color: #2563eb;
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #24292f;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>CodeCollective</h2>
+    </nav>
+
+    <div class="container">
+        <h1>Welcome to CodeCollective!</h1>
+
+        <p>
+            A collaborative space where developers
+            learn, build projects, and grow together.
+        </p>
+
+        <p>
+            Share ideas. Write code. Build something amazing!
+        </p>
+
+        <button onclick="showMessage()">
+            Get Started
+        </button>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CodeCollective. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            alert("Welcome to CodeCollective! Happy Coding!");
+        }
+    </script>
+
+</body>
+</html>
